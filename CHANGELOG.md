@@ -6,6 +6,13 @@ All notable changes to `tilttek/accessible-dice-bundle` will be documented in th
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.9-alpha - 2026-12-26
+
+### Security
+
+- Requires `tilttek/dice` 0.4.0-alpha and `tilttek/dice-bundle` 0.4.0-alpha, their latest security releases; earlier
+  versions are no longer accepted.
+
 ## 0.1.8-alpha - 2026-12-22
 
 ### Security
